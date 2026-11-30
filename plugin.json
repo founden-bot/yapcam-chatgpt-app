@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "yapcam",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Send a video script from ChatGPT to YapCam's teleprompter and read it to camera, on a computer or in the YapCam iPhone app.",
   "author": {
     "name": "O-mega Enterprise, Inc.",
@@ -90,7 +90,7 @@
             }
           ]
         },
-        "demo_recording_url": "https://yapcam.cc/review/yapcam-chatgpt-app-demo.mp4",
+        "demo_recording_url": "https://raw.githubusercontent.com/founden-bot/yapcam-chatgpt-app/main/demo.mp4",
         "commerce": false,
         "commerce_description": "YapCam sells nothing through the app. Its two tools open a script in the teleprompter and time a script. The link opens YapCam's teleprompter on yapcam.cc, and on an iPhone the YapCam app from the App Store; no purchase, payment or sign-up happens in ChatGPT."
       },
