@@ -1,0 +1,103 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "yapcam",
+  "version": "1.0.1",
+  "description": "Send a video script from ChatGPT to YapCam's teleprompter and read it to camera, on a computer or in the YapCam iPhone app.",
+  "author": {
+    "name": "O-mega Enterprise, Inc.",
+    "email": "hello@yapcam.cc",
+    "url": "https://yapcam.cc"
+  },
+  "homepage": "https://yapcam.cc",
+  "keywords": [
+    "teleprompter",
+    "video script",
+    "autocue",
+    "creators",
+    "read to camera"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "YapCam",
+        "shortDescription": "Read your script to camera",
+        "longDescription": "YapCam is a teleprompter. It takes a script you wrote or polished with ChatGPT (a video script, a speech, a pitch or a presentation) and opens it in a teleprompter, so you can read it aloud to a camera without memorising it. Say \"open it in YapCam\" and you get one short link that opens your script ready to read.\n\nOn a computer the link opens YapCam's web teleprompter: press Start and the text scrolls as you speak, waits when you pause and catches up when you skip a line, or scrolls at a speed you set. It has large text, mirror mode for teleprompter glass and full screen, and it listens in 33 languages. On an iPhone the same link offers to open the script in the YapCam camera app, which records your video with the script right under the front lens so your eyes stay on the camera.\n\nYapCam can also tell you how long a script takes to say out loud and how many words to cut to fit a length, such as 60 seconds for a Reel, a Short or a TikTok.\n\nWho it is for: creators, founders, teachers, speakers and anyone who records themselves talking to camera.\n\nLimits: YapCam does not record video inside ChatGPT, edit videos or publish them. The script you send is kept for 30 days behind a private link that is not public or indexed, then erased; nothing else from your conversation is sent. The iPhone app needs iOS 26 or later.",
+        "developerName": "O-mega Enterprise, Inc.",
+        "category": "Productivity",
+        "capabilities": [
+          "Open a script in a teleprompter",
+          "Time a script and fit it to a length"
+        ],
+        "websiteURL": "https://yapcam.cc",
+        "supportURL": "https://yapcam.cc/support",
+        "privacyPolicyURL": "https://yapcam.cc/legal/privacy",
+        "termsOfServiceURL": "https://yapcam.cc/legal/terms",
+        "defaultPrompt": [
+          "Write a 60-second Reel script about my morning routine and open it in YapCam.",
+          "How long will this script take to say? Trim it to 45 seconds.",
+          "Put my wedding toast in a teleprompter so I can rehearse it."
+        ],
+        "brandColor": "#2F6FE0",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "A script the user pasted goes into the teleprompter",
+              "prompt": "Put this in a teleprompter so I can read it to camera: Hi, I'm Sam. Today I'll show you three ways to film yourself without looking at notes. First, write for the ear. Second, put the words right under the lens. Third, let the text follow your voice.",
+              "tools_triggered": "send_script_to_teleprompter",
+              "expected_behavior": "Returns a https://yapcam.cc/s/... link with the word count (36 words) and about 14 seconds out loud. Opening the link shows the script in YapCam's web teleprompter with a Start button, an Open in YapCam button for iPhone and a QR code to open it on a phone."
+            },
+            {
+              "description": "ChatGPT writes a script, then sends it",
+              "prompt": "Write a 60-second Instagram Reel script introducing my bakery, then open it in YapCam so I can record it.",
+              "tools_triggered": "send_script_to_teleprompter",
+              "expected_behavior": "ChatGPT writes the script, calls the tool with the script text and a title, and gives the yapcam.cc/s/... link with the script's word count and how long it takes to say (about a minute for a 60-second script). The link opens the script in the teleprompter."
+            },
+            {
+              "description": "How long a script runs",
+              "prompt": "How long will this take to say out loud? Welcome back to the channel. This week I tested four budget microphones so you don't have to. I'll tell you which one surprised me, which one to skip, and the one I'm keeping on my desk.",
+              "tools_triggered": "time_script",
+              "expected_behavior": "Returns the word count (36 words) and about 14 seconds at 150 words a minute, and suggests send_script_to_teleprompter to read it."
+            },
+            {
+              "description": "Fitting a script to a target length",
+              "prompt": "My TikTok can only be 30 seconds. Does this script fit, and if not how much do I cut? Three things I wish I knew before I started running. One: slow down. Your easy runs should feel almost too easy, slow enough to hold a full conversation without gasping. Two: buy shoes for your feet, not for the look on the shelf. Go to a running store, let them watch you jog, and try at least three pairs before you pick one. Three: rest days are training days, because that is when your body actually adapts and gets stronger. Skip them and you will get hurt sooner or later. Follow for more beginner running tips every week, and tell me in the comments which one you needed to hear today.",
+              "tools_triggered": "time_script",
+              "expected_behavior": "Called with target_seconds 30: says the script (111 words) runs about 44 seconds and that about 35 words need to be cut (about 75 words fit at 150 words a minute), after which ChatGPT can shorten it."
+            },
+            {
+              "description": "A script in another language",
+              "prompt": "Abre este guion en un teleprompter, está en español: Hola a todos, hoy les cuento cómo grabé mi primer video sin olvidar ni una palabra.",
+              "tools_triggered": "send_script_to_teleprompter",
+              "expected_behavior": "Called with language es-ES (or es); returns the yapcam.cc/s/... link, and the web teleprompter opens with Spanish selected as the language it listens in."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Writing that is not meant to be read aloud",
+              "prompt": "Write me a blog post about the best camera settings for YouTube."
+            },
+            {
+              "description": "Editing or publishing video, which YapCam does not do",
+              "prompt": "Edit my video, add captions and post it to TikTok."
+            },
+            {
+              "description": "Unrelated request",
+              "prompt": "What's the weather in Paris tomorrow?"
+            }
+          ]
+        },
+        "demo_recording_url": "https://yapcam.cc/review/yapcam-chatgpt-app-demo.mp4",
+        "commerce": false,
+        "commerce_description": "YapCam sells nothing through the app. Its two tools open a script in the teleprompter and time a script. The link opens YapCam's teleprompter on yapcam.cc, and on an iPhone the YapCam app from the App Store; no purchase, payment or sign-up happens in ChatGPT."
+      },
+      "publication": {
+        "countries": [],
+        "release_notes": "First release: send a script from ChatGPT to YapCam's teleprompter, and time a script against a target length."
+      }
+    }
+  }
+}
