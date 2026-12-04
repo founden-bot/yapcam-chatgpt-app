@@ -46,3 +46,18 @@ Add `https://yapcam.cc/api/mcp` under Settings > Connectors. Setup guide: [yapca
 - `demo.mp4`: review walkthrough with live calls to `https://yapcam.cc/api/mcp`.
 
 Privacy: https://yapcam.cc/legal/privacy | Support: https://yapcam.cc/support
+
+## Official MCP Registry & Discovery
+
+- **Official MCP Registry**: `cc.yapcam/teleprompter` (`https://registry.modelcontextprotocol.io/v0.1/servers/cc.yapcam%2Fteleprompter/versions/latest`)
+- **MCP Discovery**: [yapcam.cc/.well-known/mcp.json](https://yapcam.cc/.well-known/mcp.json)
+- **A2A Agent Card**: [yapcam.cc/.well-known/agent-card.json](https://yapcam.cc/.well-known/agent-card.json)
+- **LLM Reference**: [yapcam.cc/llms.txt](https://yapcam.cc/llms.txt)
+
+## Free Creator Resources on YapCam
+
+- [Free Voice-Following Web Teleprompter](https://yapcam.cc/teleprompter) (also in [Español](https://yapcam.cc/teleprompter/es), [Deutsch](https://yapcam.cc/teleprompter/de), [Português](https://yapcam.cc/teleprompter/pt), [Français](https://yapcam.cc/teleprompter/fr), [Italiano](https://yapcam.cc/teleprompter/it), [日本語](https://yapcam.cc/teleprompter/ja))
+- [Video Script Timer & Speech Length Calculator](https://yapcam.cc/script-timer)
+- [25 Free Video Script Templates](https://yapcam.cc/script-templates) ([Printable PDF](https://yapcam.cc/downloads/video-script-templates.pdf))
+- [iPhone Teleprompter Pricing & Privacy Benchmark (2026)](https://yapcam.cc/blog/iphone-teleprompter-pricing-and-privacy-benchmark-2026)
+- [How to Write a Video Script for a Teleprompter](https://yapcam.cc/blog/how-to-write-a-teleprompter-script)
