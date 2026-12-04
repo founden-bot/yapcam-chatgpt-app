@@ -50,6 +50,7 @@ Privacy: https://yapcam.cc/legal/privacy | Support: https://yapcam.cc/support
 ## Official MCP Registry & Discovery
 
 - **Official MCP Registry**: `cc.yapcam/teleprompter` (`https://registry.modelcontextprotocol.io/v0.1/servers/cc.yapcam%2Fteleprompter/versions/latest`)
+- **Glama MCP Directory**: [glama.ai/mcp/connectors/cc.yapcam/teleprompter](https://glama.ai/mcp/connectors/cc.yapcam/teleprompter) (browse tools, check metadata, or test online with MCP Inspector)
 - **MCP Discovery**: [yapcam.cc/.well-known/mcp.json](https://yapcam.cc/.well-known/mcp.json)
 - **A2A Agent Card**: [yapcam.cc/.well-known/agent-card.json](https://yapcam.cc/.well-known/agent-card.json)
 - **LLM Reference**: [yapcam.cc/llms.txt](https://yapcam.cc/llms.txt)
