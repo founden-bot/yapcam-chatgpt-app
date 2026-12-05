@@ -36,9 +36,10 @@ Add `https://yapcam.cc/api/mcp` under Settings > Connectors. Setup guide: [yapca
 ## Companion tools & resources
 
 - [Web teleprompter](https://yapcam.cc/teleprompter) (browser teleprompter powered by open-source [voice-follow](https://github.com/founden-bot/voice-follow))
+- [Teleprompter script formatter](https://yapcam.cc/script-formatter) (strips Markdown, breaks run-on sentences into breath-sized lines, inserts `[PAUSE]` cues)
 - [Video script timer](https://yapcam.cc/script-timer) (words-to-minutes calculator and sentence-length checker)
 - [Video script templates](https://yapcam.cc/script-templates) (25 spoken-ready templates for YouTube, TikTok, Reels, courses, and speeches)
-- [YapCam on the App Store](https://apps.apple.com/app/id6809358324)
+- [YapCam on the App Store](https://apps.apple.com/app/id6809358324) (use code `CREATOR` for your first month of YapCam Pro free)
 
 ## What is in this repository
 
@@ -57,8 +58,10 @@ Privacy: https://yapcam.cc/legal/privacy | Support: https://yapcam.cc/support
 
 ## Free Creator Resources on YapCam
 
-- [Free Voice-Following Web Teleprompter](https://yapcam.cc/teleprompter) (also in [Español](https://yapcam.cc/teleprompter/es), [Deutsch](https://yapcam.cc/teleprompter/de), [Português](https://yapcam.cc/teleprompter/pt), [Français](https://yapcam.cc/teleprompter/fr), [Italiano](https://yapcam.cc/teleprompter/it), [日本語](https://yapcam.cc/teleprompter/ja))
+- [Free Voice-Following Web Teleprompter](https://yapcam.cc/teleprompter) (also in [Español](https://yapcam.cc/teleprompter/es), [Deutsch](https://yapcam.cc/teleprompter/de), [Português](https://yapcam.cc/teleprompter/pt), [Français](https://yapcam.cc/teleprompter/fr), [Italiano](https://yapcam.cc/teleprompter/it), [日本語](https://yapcam.cc/teleprompter/ja), [Bahasa Indonesia](https://yapcam.cc/teleprompter/id), [Türkçe](https://yapcam.cc/teleprompter/tr), [Nederlands](https://yapcam.cc/teleprompter/nl), [Tiếng Việt](https://yapcam.cc/teleprompter/vi))
+- [Teleprompter Script Formatter](https://yapcam.cc/script-formatter)
 - [Video Script Timer & Speech Length Calculator](https://yapcam.cc/script-timer)
 - [25 Free Video Script Templates](https://yapcam.cc/script-templates) ([Printable PDF](https://yapcam.cc/downloads/video-script-templates.pdf))
 - [iPhone Teleprompter Pricing & Privacy Benchmark (2026)](https://yapcam.cc/blog/iphone-teleprompter-pricing-and-privacy-benchmark-2026)
+- [How to Keep Eye Contact While Reading a Teleprompter on iPhone](https://yapcam.cc/blog/how-to-keep-eye-contact-reading-teleprompter-on-iphone)
 - [How to Write a Video Script for a Teleprompter](https://yapcam.cc/blog/how-to-write-a-teleprompter-script)
