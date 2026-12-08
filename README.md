@@ -58,12 +58,13 @@ Privacy: https://yapcam.cc/legal/privacy | Support: https://yapcam.cc/support
 - **A2A Agent Card**: [yapcam.cc/.well-known/agent-card.json](https://yapcam.cc/.well-known/agent-card.json)
 - **LLM Reference**: [yapcam.cc/llms.txt](https://yapcam.cc/llms.txt)
 
-## Free Creator Resources on YapCam
+## Free Creator & Developer Tools Powered by `voice-follow`
 
-- [Free Voice-Following Web Teleprompter](https://yapcam.cc/teleprompter) (also in [Español](https://yapcam.cc/teleprompter/es), [Deutsch](https://yapcam.cc/teleprompter/de), [Português](https://yapcam.cc/teleprompter/pt), [Français](https://yapcam.cc/teleprompter/fr), [Italiano](https://yapcam.cc/teleprompter/it), [日本語](https://yapcam.cc/teleprompter/ja), [Bahasa Indonesia](https://yapcam.cc/teleprompter/id), [Türkçe](https://yapcam.cc/teleprompter/tr), [Nederlands](https://yapcam.cc/teleprompter/nl), [Tiếng Việt](https://yapcam.cc/teleprompter/vi))
-- [Teleprompter Script Formatter](https://yapcam.cc/script-formatter)
-- [Video Script Timer & Speech Length Calculator](https://yapcam.cc/script-timer)
-- [25 Free Video Script Templates](https://yapcam.cc/script-templates) ([Printable PDF](https://yapcam.cc/downloads/video-script-templates.pdf))
-- [iPhone Teleprompter Pricing & Privacy Benchmark (2026)](https://yapcam.cc/blog/iphone-teleprompter-pricing-and-privacy-benchmark-2026)
-- [How to Keep Eye Contact While Reading a Teleprompter on iPhone](https://yapcam.cc/blog/how-to-keep-eye-contact-reading-teleprompter-on-iphone)
-- [How to Write a Video Script for a Teleprompter](https://yapcam.cc/blog/how-to-write-a-teleprompter-script)
+- **[Free Online Voice-Following Teleprompter](https://yapcam.cc/teleprompter)** (33 languages, mirror mode, zero sign-up)
+- **[SRT, VTT & YouTube Transcript to Teleprompter Converter](https://yapcam.cc/srt-teleprompter)** (plus plain script to timed `.srt` / `.vtt` export)
+- **[Video Script Timer & Speech Length Calculator](https://yapcam.cc/script-timer)** + **[30-Second Speaking Speed Test (WPM)](https://yapcam.cc/wpm-test)**
+- **[56 Editable Video Script Templates (+ Printable PDF)](https://yapcam.cc/script-templates)** & **[36 Video Script Hooks](https://yapcam.cc/video-hooks)**
+- **[Teleprompter Distance & Eye-Contact Calculator](https://yapcam.cc/teleprompter-distance)** & **[Printable Speech Cue Card Maker](https://yapcam.cc/cue-cards)**
+- **[Reading-Aloud Pace Study (391 Audiobooks, CC BY 4.0 CSV)](https://yapcam.cc/reading-aloud-pace)**
+- **[Send Scripts from ChatGPT, Claude & Cursor via MCP](https://yapcam.cc/assistants)** (`https://yapcam.cc/api/mcp`)
+- **[YapCam for iPhone & iPad on the App Store](https://apps.apple.com/app/id6809358324)** (4K camera with voice-following teleprompter under the front lens)
