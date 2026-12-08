@@ -1,10 +1,16 @@
 # YapCam MCP Server & ChatGPT App
 
-[YapCam](https://yapcam.cc) is a voice-following teleprompter for iPhone and the web. This repository holds the ChatGPT app package and documentation for YapCam's remote MCP server, which lets anyone who writes a video script, speech, or pitch with an AI assistant send it directly to a teleprompter and read it to camera.
+[YapCam](https://yapcam.cc) is a voice-following teleprompter for iPhone, iPad, and the web. This repository holds the ChatGPT app package and documentation for YapCam's public remote MCP server, which lets anyone who writes a video script, speech, sponsor read, or pitch with an AI assistant estimate its runtime, format it for camera delivery, convert SRT/VTT transcripts, and send it straight to a teleprompter.
 
 ## Connect from any MCP client
 
-Endpoint: `https://yapcam.cc/api/mcp` (Streamable HTTP, no sign-in required)
+Endpoint: `https://yapcam.cc/api/mcp` (Streamable HTTP, stateless, no authentication required)
+
+Discovery files:
+- `https://yapcam.cc/.well-known/mcp.json`
+- `https://yapcam.cc/.well-known/agent-card.json`
+- `https://yapcam.cc/llms.txt` and `https://yapcam.cc/llms-full.txt`
+- Official MCP Registry: `cc.yapcam/teleprompter`
 
 **Claude Code**
 
@@ -28,43 +34,20 @@ claude mcp add --transport http yapcam https://yapcam.cc/api/mcp
 
 Add `https://yapcam.cc/api/mcp` under Settings > Connectors. Setup guide: [yapcam.cc/assistants](https://yapcam.cc/assistants).
 
-## Tools
+## Tools (5)
 
-- `send_script_to_teleprompter`: sends a script (with optional title and BCP-47 language tag) and returns a private short link (`yapcam.cc/s/<id>`) plus estimated read time. Opening the link on a computer opens the [web teleprompter](https://yapcam.cc/teleprompter); opening it on an iPhone imports it into the [YapCam iPhone camera app](https://apps.apple.com/app/id6809358324). Kept 30 days, then deleted.
+- `send_script_to_teleprompter`: sends a script (with optional title and BCP-47 language tag) and returns a private short link (`yapcam.cc/s/<id>`) plus estimated read time. Opening the link on a computer opens the [web teleprompter](https://yapcam.cc/teleprompter); opening it on an iPhone or iPad imports it into the [YapCam camera app](https://apps.apple.com/app/id6809358324). Kept 30 days, then deleted.
 - `time_script`: counts words, calculates speaking duration at a chosen words-per-minute pace, and reports how many words to cut or add to fit a target length (such as 60 seconds for a Reel or Short). Stores nothing.
+- `estimate_script_duration`: analyzes a script across slow (115 WPM), natural (135 WPM), conversational (150 WPM), and short-form (170 WPM) delivery paces, flags sentences over 22 words that break eye contact, and checks fit against an optional target slot. Stores nothing.
+- `format_teleprompter_script`: cleans Markdown headings, bullets, and optional stage cues into short breath-paced teleprompter lines with optional `[PAUSE]` cues. Stores nothing.
+- `convert_srt_to_script`: strips cue numbers, timestamps, WebVTT tags, rolling auto-caption duplicates, and `[Music]` cues from SRT, VTT, or YouTube transcripts into clean camera-ready paragraphs. Stores nothing.
 
-## Companion tools & resources
+## Creator Utilities & Open Datasets
 
-- [Web teleprompter](https://yapcam.cc/teleprompter) (browser teleprompter powered by open-source [voice-follow](https://github.com/founden-bot/voice-follow))
-- [Teleprompter script formatter](https://yapcam.cc/script-formatter) (strips Markdown, breaks run-on sentences into breath-sized lines, inserts `[PAUSE]` cues)
-- [Video script timer](https://yapcam.cc/script-timer) (words-to-minutes calculator and sentence-length checker)
-- [Video script templates](https://yapcam.cc/script-templates) (40 editable spoken-ready templates with live reading-time calculators for YouTube, TikTok, Reels, courses, demos, pitches, and speeches)
-- [Reading-aloud pace study](https://yapcam.cc/reading-aloud-pace) (open CC BY 4.0 dataset of 391 audiobooks by 281 readers: 157 WPM English median)
-- [iPhone teleprompter app comparison](https://yapcam.cc/compare) (15 apps compared side by side on price, voice-following, and privacy)
-- [YapCam on the App Store](https://apps.apple.com/app/id6809358324) (use code `CREATOR` for your first month of YapCam Pro free)
-
-## What is in this repository
-
-- `plugin.json`, `mcp.json`, `assets/`: the app package submitted to OpenAI's plugin directory.
-- `demo.mp4`: review walkthrough with live calls to `https://yapcam.cc/api/mcp`.
-
-Privacy: https://yapcam.cc/legal/privacy | Support: https://yapcam.cc/support
-
-## Official MCP Registry & Discovery
-
-- **Official MCP Registry**: `cc.yapcam/teleprompter` (`https://registry.modelcontextprotocol.io/v0.1/servers/cc.yapcam%2Fteleprompter/versions/latest`)
-- **Glama MCP Directory**: [glama.ai/mcp/connectors/cc.yapcam/teleprompter](https://glama.ai/mcp/connectors/cc.yapcam/teleprompter) (browse tools, check metadata, or test online with MCP Inspector)
-- **MCP Discovery**: [yapcam.cc/.well-known/mcp.json](https://yapcam.cc/.well-known/mcp.json)
-- **A2A Agent Card**: [yapcam.cc/.well-known/agent-card.json](https://yapcam.cc/.well-known/agent-card.json)
-- **LLM Reference**: [yapcam.cc/llms.txt](https://yapcam.cc/llms.txt)
-
-## Free Creator & Developer Tools Powered by `voice-follow`
-
-- **[Free Online Voice-Following Teleprompter](https://yapcam.cc/teleprompter)** (33 languages, mirror mode, zero sign-up)
-- **[SRT, VTT & YouTube Transcript to Teleprompter Converter](https://yapcam.cc/srt-teleprompter)** (plus plain script to timed `.srt` / `.vtt` export)
-- **[Video Script Timer & Speech Length Calculator](https://yapcam.cc/script-timer)** + **[30-Second Speaking Speed Test (WPM)](https://yapcam.cc/wpm-test)**
-- **[56 Editable Video Script Templates (+ Printable PDF)](https://yapcam.cc/script-templates)** & **[36 Video Script Hooks](https://yapcam.cc/video-hooks)**
-- **[Teleprompter Distance & Eye-Contact Calculator](https://yapcam.cc/teleprompter-distance)** & **[Printable Speech Cue Card Maker](https://yapcam.cc/cue-cards)**
-- **[Reading-Aloud Pace Study (391 Audiobooks, CC BY 4.0 CSV)](https://yapcam.cc/reading-aloud-pace)**
-- **[Send Scripts from ChatGPT, Claude & Cursor via MCP](https://yapcam.cc/assistants)** (`https://yapcam.cc/api/mcp`)
-- **[YapCam for iPhone & iPad on the App Store](https://apps.apple.com/app/id6809358324)** (4K camera with voice-following teleprompter under the front lens)
+- [Free Voice-Following Web Teleprompter](https://yapcam.cc/teleprompter) (MIT engine: [founden-bot/voice-follow](https://github.com/founden-bot/voice-follow))
+- [SRT & Transcript to Teleprompter Converter](https://yapcam.cc/srt-teleprompter)
+- [Short-Form 60s Hook & Pacing Script Timer](https://yapcam.cc/short-form-script-timer)
+- [Teleprompter Camera Eye-Line & Reading-Distance Calculator](https://yapcam.cc/eye-line-calculator)
+- [Sponsor Ad-Read & Podcast Intro Timer](https://yapcam.cc/ad-read-timer)
+- [56 Open Video Script Templates (CC BY 4.0)](https://github.com/founden-bot/video-script-templates)
+- [391-Audiobook Reading-Aloud Pace Study (CC BY 4.0)](https://github.com/founden-bot/reading-aloud-pace)
