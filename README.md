@@ -38,7 +38,9 @@ Add `https://yapcam.cc/api/mcp` under Settings > Connectors. Setup guide: [yapca
 - [Web teleprompter](https://yapcam.cc/teleprompter) (browser teleprompter powered by open-source [voice-follow](https://github.com/founden-bot/voice-follow))
 - [Teleprompter script formatter](https://yapcam.cc/script-formatter) (strips Markdown, breaks run-on sentences into breath-sized lines, inserts `[PAUSE]` cues)
 - [Video script timer](https://yapcam.cc/script-timer) (words-to-minutes calculator and sentence-length checker)
-- [Video script templates](https://yapcam.cc/script-templates) (25 spoken-ready templates for YouTube, TikTok, Reels, courses, and speeches)
+- [Video script templates](https://yapcam.cc/script-templates) (40 editable spoken-ready templates with live reading-time calculators for YouTube, TikTok, Reels, courses, demos, pitches, and speeches)
+- [Reading-aloud pace study](https://yapcam.cc/reading-aloud-pace) (open CC BY 4.0 dataset of 391 audiobooks by 281 readers: 157 WPM English median)
+- [iPhone teleprompter app comparison](https://yapcam.cc/compare) (15 apps compared side by side on price, voice-following, and privacy)
 - [YapCam on the App Store](https://apps.apple.com/app/id6809358324) (use code `CREATOR` for your first month of YapCam Pro free)
 
 ## What is in this repository
