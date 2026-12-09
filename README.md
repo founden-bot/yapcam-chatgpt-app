@@ -53,3 +53,11 @@ Add `https://yapcam.cc/api/mcp` under Settings > Connectors. Setup guide: [yapca
 - [Sponsor Ad-Read & Podcast Intro Timer](https://yapcam.cc/ad-read-timer)
 - [56 Open Video Script Templates (CC BY 4.0)](https://github.com/founden-bot/video-script-templates)
 - [391-Audiobook Reading-Aloud Pace Study (CC BY 4.0)](https://github.com/founden-bot/reading-aloud-pace)
+
+## Interactive Script-Pacing Tool, Comparisons & Localized Hubs
+
+- [Interactive Script Timer & Live Teleprompter Pacing Tool (110 to 180 WPM)](https://yapcam.cc/tools/script-timer)
+- Comparisons: [YapCam vs PromptSmart](https://yapcam.cc/compare/promptsmart), [BIGVU](https://yapcam.cc/compare/bigvu), [Captions](https://yapcam.cc/compare/captions), [Elgato Prompter](https://yapcam.cc/compare/elgato), [Descript Eye Contact](https://yapcam.cc/compare/descript)
+- Creator Setups: [iPhone Eye-Contact Teleprompter](https://yapcam.cc/teleprompter-for/iphone-eye-contact-teleprompter), [iPad Desk Teleprompter](https://yapcam.cc/teleprompter-for/ipad-desk-teleprompter), [Shorts & Reels Voice-Scroll Setup](https://yapcam.cc/teleprompter-for/shorts-reels-voice-scroll-setup)
+- Localized App Store Hubs: [Español](https://yapcam.cc/es), [Italiano](https://yapcam.cc/it), [Nederlands](https://yapcam.cc/nl), [Português](https://yapcam.cc/pt), [Français](https://yapcam.cc/fr)
+- MCP Resources (`resources/list` & `resources/read`): exposes `yapcam://tools/script-timer`, `yapcam://compare/*`, `yapcam://guides/*`, and `yapcam://locales/*` as Markdown context for AI assistants alongside [`/llms-full.txt`](https://yapcam.cc/llms-full.txt).
