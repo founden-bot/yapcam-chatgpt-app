@@ -65,3 +65,9 @@ Add `https://yapcam.cc/api/mcp` under Settings > Connectors. Setup guide: [yapca
 ## 15 Ready-to-Use Creator Script & Teleprompter Hubs
 
 - [All 15 Creator Script Hubs](https://yapcam.cc/scripts): [YouTube Talking-Head Hooks](https://yapcam.cc/scripts/youtube-talking-head-hooks) · [TikTok/Reels 60s Pacing](https://yapcam.cc/scripts/tiktok-reels-60s-pacing) · [LinkedIn Founder Video](https://yapcam.cc/scripts/linkedin-founder-video) · [Podcast Intro & Ad-Reads](https://yapcam.cc/scripts/podcast-intro-ad-read) · [Online Course & Webinar](https://yapcam.cc/scripts/online-course-webinar) · [Real Estate Walkthrough](https://yapcam.cc/scripts/real-estate-walkthrough) · [SaaS Demo & Loom](https://yapcam.cc/scripts/saas-demo-loom) · [Product Launch](https://yapcam.cc/scripts/product-launch-video) · [Medical & Legal Explainer](https://yapcam.cc/scripts/medical-legal-explainer) · [iPhone Tripod Eye-Contact](https://yapcam.cc/scripts/iphone-tripod-eye-contact) · [iPad Pro Desk Teleprompter](https://yapcam.cc/scripts/ipad-pro-desk-teleprompter) · [Coaching Videos](https://yapcam.cc/scripts/coaching-video-scripts) · [UGC Ads](https://yapcam.cc/scripts/ugc-ad-scripts) · [Keynote Rehearsal](https://yapcam.cc/scripts/keynote-rehearsal-scripts) · [News & Commentary](https://yapcam.cc/scripts/news-commentary-teleprompter)
+
+## Teleprompter Switcher Guides & Client-Side Script Timer
+
+- [10 Teleprompter Switcher Guides (BIGVU, Captions, PromptSmart Pro, CapCut, Descript, Elgato, Parrot, Elegant, Apple Notes)](https://yapcam.cc/vs)
+- [Zero-Upload Browser WPM Script Timer & Local Cue-Card Previewer](https://yapcam.cc/tools/script-timer)
+- [15 Creator Script Templates & Camera Setup Hubs](https://yapcam.cc/scripts)
