@@ -10,7 +10,7 @@ Discovery files:
 - `https://yapcam.cc/.well-known/mcp.json`
 - `https://yapcam.cc/.well-known/agent-card.json`
 - `https://yapcam.cc/llms.txt` and `https://yapcam.cc/llms-full.txt`
-- Official MCP Registry: `cc.yapcam/teleprompter`
+- Official MCP Registry: `cc.yapcam/teleprompter` (`v1.1.0`)
 
 **Claude Code**
 
@@ -44,6 +44,8 @@ Add `https://yapcam.cc/api/mcp` under Settings > Connectors. Setup guide: [yapca
 
 ## Creator Utilities & Open Datasets
 
+- [20 Flagship Video Script Templates](https://yapcam.cc/templates) (1-click browser teleprompter & iPhone/iPad QR handoff)
+- [Free Embeddable Script Timer Widget](https://yapcam.cc/embed) (1-line HTML iframe for creator blogs & newsletters)
 - [Free Voice-Following Web Teleprompter](https://yapcam.cc/teleprompter) (MIT engine: [founden-bot/voice-follow](https://github.com/founden-bot/voice-follow))
 - [SRT & Transcript to Teleprompter Converter](https://yapcam.cc/srt-teleprompter)
 - [Short-Form 60s Hook & Pacing Script Timer](https://yapcam.cc/short-form-script-timer)
