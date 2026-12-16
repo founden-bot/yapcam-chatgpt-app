@@ -1,5 +1,7 @@
 # YapCam MCP Server & ChatGPT App
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-founden-bot-yapcam-chatgpt-app-5599cf33/badge.svg)](https://www.tensorblock.co/mcp/servers/github-founden-bot-yapcam-chatgpt-app-5599cf33)
+
 [YapCam](https://yapcam.cc) is a voice-following teleprompter for iPhone, iPad, and the web. This repository holds the ChatGPT app package and documentation for YapCam's public remote MCP server, which lets anyone who writes a video script, speech, sponsor read, or pitch with an AI assistant estimate its runtime, format it for camera delivery, convert SRT/VTT transcripts, and send it straight to a teleprompter.
 
 ## Connect from any MCP client
